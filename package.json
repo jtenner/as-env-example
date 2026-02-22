@@ -20,6 +20,6 @@
   },
   "homepage": "https://github.com/jtenner/as-env-example#readme",
   "dependencies": {
-    "assemblyscript": "^0.8.0"
+    "assemblyscript": "^0.8.1"
   }
 }
